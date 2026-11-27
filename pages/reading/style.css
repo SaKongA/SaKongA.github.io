@@ -1,0 +1,328 @@
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 32px;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color var(--selection-duration) ease;
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+.back-icon {
+  width: 16px;
+  height: 16px;
+  background: currentColor;
+  -webkit-mask: url("../../assets/icons/back.svg") center / contain no-repeat;
+  mask: url("../../assets/icons/back.svg") center / contain no-repeat;
+}
+
+.reading-page {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.book-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.book-directory {
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.book-directory:hover,
+.book-pagination a:hover {
+  color: var(--accent);
+}
+
+.book-pagination {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.book-pagination a {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 100%;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color var(--selection-duration) ease;
+}
+
+.book-pagination a span:first-child {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.book-pagination .next {
+  margin-left: auto;
+  text-align: right;
+}
+
+.post-header h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+
+.post-header time {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.post-content {
+  margin-top: 40px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.post-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.post .post-content img {
+  display: block;
+  width: auto;
+  max-width: min(100%, 680px);
+  margin: 24px auto;
+}
+
+.content-table {
+  max-width: 100%;
+  margin: 24px 0;
+  overflow-x: auto;
+  border: 1px solid rgba(243, 241, 235, 0.16);
+  border-radius: 8px;
+}
+
+.post-content table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.925rem;
+  line-height: 1.7;
+}
+
+.post-content th,
+.post-content td {
+  padding: 12px 16px;
+  border-right: 1px solid rgba(243, 241, 235, 0.16);
+  border-bottom: 1px solid rgba(243, 241, 235, 0.16);
+  text-align: left;
+  vertical-align: top;
+}
+
+.post-content th {
+  color: var(--muted);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.post-content th:last-child,
+.post-content td:last-child {
+  border-right: 0;
+}
+
+.post-content tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.post-content pre {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  padding: 52px 20px 16px;
+  background: var(--panel);
+  border-radius: var(--radius-card);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  white-space: pre;
+  overflow-wrap: normal;
+}
+
+.post-content pre:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.post-content .hljs-keyword,
+.post-content .hljs-selector-tag,
+.post-content .hljs-literal {
+  color: #e8a8a1;
+}
+
+.post-content .hljs-string,
+.post-content .hljs-regexp,
+.post-content .hljs-attribute {
+  color: #b8d7ad;
+}
+
+.post-content .hljs-title,
+.post-content .hljs-function,
+.post-content .hljs-section {
+  color: #c7b9e7;
+}
+
+.post-content .hljs-number,
+.post-content .hljs-built_in,
+.post-content .hljs-type,
+.post-content .hljs-meta,
+.post-content .hljs-variable {
+  color: #d8c490;
+}
+
+.post-content .hljs-comment,
+.post-content .hljs-quote {
+  color: #a3aaa4;
+}
+
+.code-block {
+  position: relative;
+}
+
+@media (pointer: fine) {
+  .post-content pre.has-code-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .post-content pre.has-code-scrollbar::-webkit-scrollbar {
+    height: 0;
+  }
+}
+
+.code-scrollbar {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 2px;
+  height: 12px;
+  touch-action: none;
+}
+
+.code-scrollbar[hidden] {
+  display: none;
+}
+
+.code-scrollbar-thumb {
+  position: absolute;
+  bottom: 3px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--ink);
+  opacity: var(--scrollbar-opacity);
+  transition: opacity var(--selection-duration) ease;
+}
+
+.code-scrollbar:hover .code-scrollbar-thumb,
+.code-scrollbar.is-dragging .code-scrollbar-thumb {
+  opacity: var(--scrollbar-active-opacity);
+}
+
+@media (pointer: coarse) {
+  .code-scrollbar {
+    display: none;
+  }
+}
+
+.code-language {
+  position: absolute;
+  top: 14px;
+  left: 20px;
+  right: 56px;
+  overflow: hidden;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.copy-code {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 4px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: color var(--selection-duration) ease;
+}
+
+.copy-code:hover {
+  color: var(--accent);
+}
+
+.copy-code:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.copy-icon {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background: currentColor;
+  transition: opacity var(--selection-duration) ease,
+    color var(--selection-duration) ease;
+}
+
+.icon-copy {
+  -webkit-mask: url("../../assets/icons/copy.svg") center / contain no-repeat;
+  mask: url("../../assets/icons/copy.svg") center / contain no-repeat;
+}
+
+.icon-check {
+  -webkit-mask: url("../../assets/icons/check.svg") center / contain no-repeat;
+  mask: url("../../assets/icons/check.svg") center / contain no-repeat;
+  color: var(--accent);
+}
+
+.icon-close {
+  -webkit-mask: url("../../assets/icons/close.svg") center / contain no-repeat;
+  mask: url("../../assets/icons/close.svg") center / contain no-repeat;
+}
+
+.icon-check,
+.icon-close,
+.copy-code.is-copied .icon-copy,
+.copy-code.is-failed .icon-copy {
+  opacity: 0;
+}
+
+.copy-code.is-copied .icon-check,
+.copy-code.is-failed .icon-close {
+  opacity: 1;
+}
+
+.copy-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

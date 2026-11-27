@@ -1,0 +1,33 @@
+.book-list {
+  max-width: 760px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.book-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 32px;
+}
+
+.book-author {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.book-list a {
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color var(--selection-duration) ease;
+}
+
+.book-list a:hover {
+  color: var(--accent);
+}
+
+
+

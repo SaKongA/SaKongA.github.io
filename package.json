@@ -1,0 +1,17 @@
+{
+  "name": "kaysonlab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs dev"
+  },
+  "dependencies": {
+    "highlight.js": "^11.12.0",
+    "markdown-it": "^14.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
