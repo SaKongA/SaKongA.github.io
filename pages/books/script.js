@@ -27,9 +27,7 @@ export function renderBooks(container, books) {
   else area.textContent = '暂无书籍。';
 }
 
-export function renderBookReading(container, books, route, chapter) {
-  const book = books.find(item => item.id === decodeURIComponent(route[1]));
-  const file = route[2] ? decodeURIComponent(route[2]) : 'index.md';
+export function renderBookReading(container, book, file, chapter) {
   const area = container.querySelector('.reading-page');
   const article = area.querySelector('.post');
   const back = area.querySelector('.back-link');
@@ -86,7 +84,11 @@ export function renderBookReading(container, books, route, chapter) {
     const pagination = document.createElement('nav');
     pagination.className = 'book-pagination';
     pagination.setAttribute('aria-label', '章节切换');
-    for (const [item, label, className] of [[previous, '上一节', 'previous'], [next, file === 'index.md' ? '开始阅读' : '下一节', 'next']]) {
+    const chapterPagination = Boolean(book.aliases);
+    for (const [item, label, className] of [
+      [previous, chapterPagination ? '上一章' : '上一节', 'previous'],
+      [next, file === 'index.md' ? '开始阅读' : chapterPagination ? '下一章' : '下一节', 'next']
+    ]) {
       if (!item) continue;
       const link = document.createElement('a');
       link.href = bookRoute(book, item.file);

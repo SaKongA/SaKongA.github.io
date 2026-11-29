@@ -109,7 +109,13 @@ async function build() {
         }
       }
     }
-    books.push({ id: entry.name, title, author, chapters, contents });
+    let aliases;
+    try {
+      aliases = JSON.parse(await readFile(path.join(directory, 'aliases.json'), 'utf8'));
+    } catch (error) {
+      if (error.code !== 'ENOENT') throw error;
+    }
+    books.push({ id: entry.name, title, author, chapters, contents, aliases });
     const bookOutput = path.join(output, 'book-data', entry.name);
     await mkdir(bookOutput, { recursive: true });
     for (const chapter of chapters) {

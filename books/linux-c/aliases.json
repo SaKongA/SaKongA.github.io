@@ -1,0 +1,690 @@
+{
+  "apas01.md": {
+    "file": "apa.md",
+    "anchor": "id2906424"
+  },
+  "apas02.md": {
+    "file": "apa.md",
+    "anchor": "id2906489"
+  },
+  "apas03.md": {
+    "file": "apa.md",
+    "anchor": "id2906750"
+  },
+  "intro.program.md": {
+    "file": "ch01.md",
+    "anchor": "intro.program"
+  },
+  "intro.naturalformal.md": {
+    "file": "ch01.md",
+    "anchor": "intro.naturalformal"
+  },
+  "ch01s03.md": {
+    "file": "ch01.md",
+    "anchor": "id2704937"
+  },
+  "intro.helloworld.md": {
+    "file": "ch01.md",
+    "anchor": "intro.helloworld"
+  },
+  "ch02s01.md": {
+    "file": "ch02.md",
+    "anchor": "id2707148"
+  },
+  "ch02s02.md": {
+    "file": "ch02.md",
+    "anchor": "id2707837"
+  },
+  "expr.variable.md": {
+    "file": "ch02.md",
+    "anchor": "expr.variable"
+  },
+  "ch02s04.md": {
+    "file": "ch02.md",
+    "anchor": "id2708536"
+  },
+  "expr.expression.md": {
+    "file": "ch02.md",
+    "anchor": "expr.expression"
+  },
+  "ch02s06.md": {
+    "file": "ch02.md",
+    "anchor": "id2709590"
+  },
+  "ch03s01.md": {
+    "file": "ch03.md",
+    "anchor": "id2712397"
+  },
+  "ch03s02.md": {
+    "file": "ch03.md",
+    "anchor": "id2712975"
+  },
+  "ch03s03.md": {
+    "file": "ch03.md",
+    "anchor": "id2713785"
+  },
+  "ch03s04.md": {
+    "file": "ch03.md",
+    "anchor": "id2714471"
+  },
+  "ch04s01.md": {
+    "file": "ch04.md",
+    "anchor": "id2718043"
+  },
+  "ch04s02.md": {
+    "file": "ch04.md",
+    "anchor": "id2718511"
+  },
+  "ch04s03.md": {
+    "file": "ch04.md",
+    "anchor": "id2718970"
+  },
+  "ch04s04.md": {
+    "file": "ch04.md",
+    "anchor": "id2719538"
+  },
+  "ch05s01.md": {
+    "file": "ch05.md",
+    "anchor": "id2721598"
+  },
+  "ch05s02.md": {
+    "file": "ch05.md",
+    "anchor": "id2721551"
+  },
+  "ch05s03.md": {
+    "file": "ch05.md",
+    "anchor": "id2722951"
+  },
+  "ch06s01.md": {
+    "file": "ch06.md",
+    "anchor": "id2726104"
+  },
+  "ch06s02.md": {
+    "file": "ch06.md",
+    "anchor": "id2726570"
+  },
+  "ch06s03.md": {
+    "file": "ch06.md",
+    "anchor": "id2726720"
+  },
+  "ch06s04.md": {
+    "file": "ch06.md",
+    "anchor": "id2727201"
+  },
+  "ch06s05.md": {
+    "file": "ch06.md",
+    "anchor": "id2727530"
+  },
+  "ch06s06.md": {
+    "file": "ch06.md",
+    "anchor": "id2727710"
+  },
+  "ch07s01.md": {
+    "file": "ch07.md",
+    "anchor": "id2730146"
+  },
+  "ch07s02.md": {
+    "file": "ch07.md",
+    "anchor": "id2730921"
+  },
+  "ch07s03.md": {
+    "file": "ch07.md",
+    "anchor": "id2731288"
+  },
+  "ch07s04.md": {
+    "file": "ch07.md",
+    "anchor": "id2731550"
+  },
+  "ch08s01.md": {
+    "file": "ch08.md",
+    "anchor": "id2733213"
+  },
+  "ch08s02.md": {
+    "file": "ch08.md",
+    "anchor": "id2733695"
+  },
+  "ch08s03.md": {
+    "file": "ch08.md",
+    "anchor": "id2734162"
+  },
+  "ch08s04.md": {
+    "file": "ch08.md",
+    "anchor": "id2734544"
+  },
+  "ch08s05.md": {
+    "file": "ch08.md",
+    "anchor": "id2734861"
+  },
+  "ch09s01.md": {
+    "file": "ch09.md",
+    "anchor": "id2737006"
+  },
+  "ch09s02.md": {
+    "file": "ch09.md",
+    "anchor": "id2738090"
+  },
+  "ch09s03.md": {
+    "file": "ch09.md",
+    "anchor": "id2737588"
+  },
+  "ch09s04.md": {
+    "file": "ch09.md",
+    "anchor": "id2738767"
+  },
+  "ch09s05.md": {
+    "file": "ch09.md",
+    "anchor": "id2738881"
+  },
+  "ch10s01.md": {
+    "file": "ch10.md",
+    "anchor": "id2740199"
+  },
+  "ch10s02.md": {
+    "file": "ch10.md",
+    "anchor": "id2741278"
+  },
+  "ch10s03.md": {
+    "file": "ch10.md",
+    "anchor": "id2741904"
+  },
+  "ch10s04.md": {
+    "file": "ch10.md",
+    "anchor": "id2742403"
+  },
+  "ch11s01.md": {
+    "file": "ch11.md",
+    "anchor": "id2745184"
+  },
+  "ch11s02.md": {
+    "file": "ch11.md",
+    "anchor": "id2745253"
+  },
+  "ch11s03.md": {
+    "file": "ch11.md",
+    "anchor": "id2745574"
+  },
+  "ch11s04.md": {
+    "file": "ch11.md",
+    "anchor": "id2746095"
+  },
+  "ch11s05.md": {
+    "file": "ch11.md",
+    "anchor": "id2746564"
+  },
+  "ch11s06.md": {
+    "file": "ch11.md",
+    "anchor": "id2746698"
+  },
+  "ch12s01.md": {
+    "file": "ch12.md",
+    "anchor": "id2749824"
+  },
+  "ch12s02.md": {
+    "file": "ch12.md",
+    "anchor": "id2749855"
+  },
+  "ch12s03.md": {
+    "file": "ch12.md",
+    "anchor": "id2750145"
+  },
+  "ch12s04.md": {
+    "file": "ch12.md",
+    "anchor": "id2750621"
+  },
+  "ch12s05.md": {
+    "file": "ch12.md",
+    "anchor": "id2750902"
+  },
+  "ch14s01.md": {
+    "file": "ch14.md",
+    "anchor": "id2752672"
+  },
+  "ch14s02.md": {
+    "file": "ch14.md",
+    "anchor": "id2753213"
+  },
+  "ch14s03.md": {
+    "file": "ch14.md",
+    "anchor": "id2753602"
+  },
+  "ch14s04.md": {
+    "file": "ch14.md",
+    "anchor": "id2754181"
+  },
+  "ch15s01.md": {
+    "file": "ch15.md",
+    "anchor": "id2756569"
+  },
+  "ch15s02.md": {
+    "file": "ch15.md",
+    "anchor": "id2757747"
+  },
+  "ch15s03.md": {
+    "file": "ch15.md",
+    "anchor": "id2757924"
+  },
+  "ch16s01.md": {
+    "file": "ch16.md",
+    "anchor": "id2761666"
+  },
+  "ch16s02.md": {
+    "file": "ch16.md",
+    "anchor": "id2762347"
+  },
+  "ch16s03.md": {
+    "file": "ch16.md",
+    "anchor": "id2762987"
+  },
+  "ch16s04.md": {
+    "file": "ch16.md",
+    "anchor": "id2763540"
+  },
+  "ch17s01.md": {
+    "file": "ch17.md",
+    "anchor": "id2766092"
+  },
+  "ch17s02.md": {
+    "file": "ch17.md",
+    "anchor": "id2766148"
+  },
+  "ch17s03.md": {
+    "file": "ch17.md",
+    "anchor": "id2766608"
+  },
+  "ch17s04.md": {
+    "file": "ch17.md",
+    "anchor": "id2767055"
+  },
+  "ch17s05.md": {
+    "file": "ch17.md",
+    "anchor": "id2767397"
+  },
+  "ch18s01.md": {
+    "file": "ch18.md",
+    "anchor": "id2769131"
+  },
+  "ch18s02.md": {
+    "file": "ch18.md",
+    "anchor": "id2769794"
+  },
+  "ch18s03.md": {
+    "file": "ch18.md",
+    "anchor": "id2769960"
+  },
+  "ch18s04.md": {
+    "file": "ch18.md",
+    "anchor": "id2770425"
+  },
+  "ch18s05.md": {
+    "file": "ch18.md",
+    "anchor": "id2770642"
+  },
+  "ch19s01.md": {
+    "file": "ch19.md",
+    "anchor": "id2774377"
+  },
+  "ch19s02.md": {
+    "file": "ch19.md",
+    "anchor": "id2776173"
+  },
+  "ch19s03.md": {
+    "file": "ch19.md",
+    "anchor": "id2777491"
+  },
+  "ch19s04.md": {
+    "file": "ch19.md",
+    "anchor": "id2779313"
+  },
+  "ch19s05.md": {
+    "file": "ch19.md",
+    "anchor": "id2779851"
+  },
+  "ch19s06.md": {
+    "file": "ch19.md",
+    "anchor": "id2780234"
+  },
+  "ch20s01.md": {
+    "file": "ch20.md",
+    "anchor": "id2786161"
+  },
+  "ch20s02.md": {
+    "file": "ch20.md",
+    "anchor": "id2787359"
+  },
+  "ch20s03.md": {
+    "file": "ch20.md",
+    "anchor": "id2789183"
+  },
+  "ch20s04.md": {
+    "file": "ch20.md",
+    "anchor": "id2789683"
+  },
+  "ch20s05.md": {
+    "file": "ch20.md",
+    "anchor": "id2791323"
+  },
+  "ch21s01.md": {
+    "file": "ch21.md",
+    "anchor": "id2796242"
+  },
+  "ch21s02.md": {
+    "file": "ch21.md",
+    "anchor": "id2797195"
+  },
+  "ch21s03.md": {
+    "file": "ch21.md",
+    "anchor": "id2798658"
+  },
+  "ch21s04.md": {
+    "file": "ch21.md",
+    "anchor": "id2799358"
+  },
+  "ch22s01.md": {
+    "file": "ch22.md",
+    "anchor": "id2802840"
+  },
+  "ch22s02.md": {
+    "file": "ch22.md",
+    "anchor": "id2804203"
+  },
+  "ch22s03.md": {
+    "file": "ch22.md",
+    "anchor": "id2804672"
+  },
+  "ch22s04.md": {
+    "file": "ch22.md",
+    "anchor": "id2805744"
+  },
+  "ch22s05.md": {
+    "file": "ch22.md",
+    "anchor": "id2806383"
+  },
+  "ch23s01.md": {
+    "file": "ch23.md",
+    "anchor": "id2809880"
+  },
+  "ch23s02.md": {
+    "file": "ch23.md",
+    "anchor": "id2811286"
+  },
+  "ch23s03.md": {
+    "file": "ch23.md",
+    "anchor": "id2811560"
+  },
+  "ch23s04.md": {
+    "file": "ch23.md",
+    "anchor": "id2812089"
+  },
+  "ch23s05.md": {
+    "file": "ch23.md",
+    "anchor": "id2812463"
+  },
+  "ch23s06.md": {
+    "file": "ch23.md",
+    "anchor": "id2812522"
+  },
+  "ch23s07.md": {
+    "file": "ch23.md",
+    "anchor": "id2813032"
+  },
+  "ch23s08.md": {
+    "file": "ch23.md",
+    "anchor": "id2813491"
+  },
+  "ch23s09.md": {
+    "file": "ch23.md",
+    "anchor": "id2813989"
+  },
+  "ch24s01.md": {
+    "file": "ch24.md",
+    "anchor": "id2818430"
+  },
+  "ch24s02.md": {
+    "file": "ch24.md",
+    "anchor": "id2820935"
+  },
+  "ch24s03.md": {
+    "file": "ch24.md",
+    "anchor": "id2821402"
+  },
+  "ch24s04.md": {
+    "file": "ch24.md",
+    "anchor": "id2821740"
+  },
+  "ch24s05.md": {
+    "file": "ch24.md",
+    "anchor": "id2822058"
+  },
+  "ch24s06.md": {
+    "file": "ch24.md",
+    "anchor": "id2822466"
+  },
+  "ch25s01.md": {
+    "file": "ch25.md",
+    "anchor": "id2827571"
+  },
+  "ch25s02.md": {
+    "file": "ch25.md",
+    "anchor": "id2829667"
+  },
+  "ch25s03.md": {
+    "file": "ch25.md",
+    "anchor": "id2835187"
+  },
+  "ch25s04.md": {
+    "file": "ch25.md",
+    "anchor": "id2835580"
+  },
+  "ch26s01.md": {
+    "file": "ch26.md",
+    "anchor": "id2844772"
+  },
+  "ch26s02.md": {
+    "file": "ch26.md",
+    "anchor": "id2845871"
+  },
+  "ch26s03.md": {
+    "file": "ch26.md",
+    "anchor": "id2846250"
+  },
+  "ch28s01.md": {
+    "file": "ch28.md",
+    "anchor": "id2850246"
+  },
+  "ch28s02.md": {
+    "file": "ch28.md",
+    "anchor": "id2850574"
+  },
+  "ch28s03.md": {
+    "file": "ch28.md",
+    "anchor": "id2851400"
+  },
+  "ch28s04.md": {
+    "file": "ch28.md",
+    "anchor": "id2852134"
+  },
+  "ch28s05.md": {
+    "file": "ch28.md",
+    "anchor": "id2852751"
+  },
+  "ch28s06.md": {
+    "file": "ch28.md",
+    "anchor": "id2852909"
+  },
+  "ch28s07.md": {
+    "file": "ch28.md",
+    "anchor": "id2853359"
+  },
+  "ch28s08.md": {
+    "file": "ch28.md",
+    "anchor": "id2853510"
+  },
+  "ch29s01.md": {
+    "file": "ch29.md",
+    "anchor": "id2857267"
+  },
+  "ch29s02.md": {
+    "file": "ch29.md",
+    "anchor": "id2857318"
+  },
+  "ch29s03.md": {
+    "file": "ch29.md",
+    "anchor": "id2860197"
+  },
+  "ch30s01.md": {
+    "file": "ch30.md",
+    "anchor": "id2865382"
+  },
+  "ch30s02.md": {
+    "file": "ch30.md",
+    "anchor": "id2865687"
+  },
+  "ch30s03.md": {
+    "file": "ch30.md",
+    "anchor": "id2866208"
+  },
+  "ch30s04.md": {
+    "file": "ch30.md",
+    "anchor": "id2867770"
+  },
+  "ch30s05.md": {
+    "file": "ch30.md",
+    "anchor": "id2868354"
+  },
+  "ch31s01.md": {
+    "file": "ch31.md",
+    "anchor": "id2871651"
+  },
+  "ch31s02.md": {
+    "file": "ch31.md",
+    "anchor": "id2872012"
+  },
+  "ch31s03.md": {
+    "file": "ch31.md",
+    "anchor": "id2872661"
+  },
+  "ch31s04.md": {
+    "file": "ch31.md",
+    "anchor": "id2873178"
+  },
+  "ch31s05.md": {
+    "file": "ch31.md",
+    "anchor": "id2873718"
+  },
+  "ch31s06.md": {
+    "file": "ch31.md",
+    "anchor": "id2875095"
+  },
+  "ch32s01.md": {
+    "file": "ch32.md",
+    "anchor": "id2878891"
+  },
+  "ch32s02.md": {
+    "file": "ch32.md",
+    "anchor": "id2879223"
+  },
+  "ch32s03.md": {
+    "file": "ch32.md",
+    "anchor": "id2880212"
+  },
+  "ch32s04.md": {
+    "file": "ch32.md",
+    "anchor": "id2880797"
+  },
+  "ch32s05.md": {
+    "file": "ch32.md",
+    "anchor": "id2881236"
+  },
+  "ch33s01.md": {
+    "file": "ch33.md",
+    "anchor": "id2883230"
+  },
+  "ch33s02.md": {
+    "file": "ch33.md",
+    "anchor": "id2884237"
+  },
+  "ch33s03.md": {
+    "file": "ch33.md",
+    "anchor": "id2884689"
+  },
+  "ch33s04.md": {
+    "file": "ch33.md",
+    "anchor": "id2885284"
+  },
+  "ch34s01.md": {
+    "file": "ch34.md",
+    "anchor": "id2890992"
+  },
+  "ch34s02.md": {
+    "file": "ch34.md",
+    "anchor": "id2892066"
+  },
+  "ch34s03.md": {
+    "file": "ch34.md",
+    "anchor": "id2892805"
+  },
+  "ch35s01.md": {
+    "file": "ch35.md",
+    "anchor": "id2895482"
+  },
+  "ch35s02.md": {
+    "file": "ch35.md",
+    "anchor": "id2895627"
+  },
+  "ch35s03.md": {
+    "file": "ch35.md",
+    "anchor": "id2896458"
+  },
+  "ch35s04.md": {
+    "file": "ch35.md",
+    "anchor": "id2897498"
+  },
+  "ch36s01.md": {
+    "file": "ch36.md",
+    "anchor": "id2899420"
+  },
+  "ch36s02.md": {
+    "file": "ch36.md",
+    "anchor": "id2899687"
+  },
+  "ch36s03.md": {
+    "file": "ch36.md",
+    "anchor": "id2899750"
+  },
+  "ch36s04.md": {
+    "file": "ch36.md",
+    "anchor": "id2899933"
+  },
+  "ch36s05.md": {
+    "file": "ch36.md",
+    "anchor": "id2900004"
+  },
+  "ch36s06.md": {
+    "file": "ch36.md",
+    "anchor": "id2900637"
+  },
+  "ch36s07.md": {
+    "file": "ch36.md",
+    "anchor": "id2900861"
+  },
+  "ch37s01.md": {
+    "file": "ch37.md",
+    "anchor": "id2902215"
+  },
+  "ch37s02.md": {
+    "file": "ch37.md",
+    "anchor": "id2903028"
+  },
+  "ch37s03.md": {
+    "file": "ch37.md",
+    "anchor": "id2904144"
+  },
+  "ch37s04.md": {
+    "file": "ch37.md",
+    "anchor": "id2904243"
+  },
+  "ch37s05.md": {
+    "file": "ch37.md",
+    "anchor": "id2904456"
+  }
+}

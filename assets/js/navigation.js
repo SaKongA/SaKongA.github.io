@@ -74,10 +74,18 @@ async function render() {
         : Promise.resolve(null)
     ]);
 
+    let book;
+    let filename;
     let chapter;
+    let anchor = new URLSearchParams(query).get('anchor');
     if (section === 'books' && route[1]) {
-      const book = books.find(item => item.id === decodeURIComponent(route[1]));
-      const filename = route[2] ? decodeURIComponent(route[2]) : 'index.md';
+      book = books.find(item => item.id === decodeURIComponent(route[1]));
+      filename = route[2] ? decodeURIComponent(route[2]) : 'index.md';
+      if (book?.aliases && Object.hasOwn(book.aliases, filename)) {
+        const alias = book.aliases[filename];
+        filename = alias.file;
+        anchor ||= alias.anchor;
+      }
       if (book && book.chapters.includes(filename)) {
         chapter = await load(`./book-data/${encodeURIComponent(book.id)}/${encodeURIComponent(filename)}.json`, controller.signal)
           .then(response => response.json());
@@ -120,10 +128,9 @@ async function render() {
         pageModule.renderBooks(content, books, route, chapter);
       }
       if (page === 'reading' && section === 'books') {
-        bookModule.renderBookReading(content, books, route, chapter);
+        bookModule.renderBookReading(content, book, filename, chapter);
       }
       document.dispatchEvent(new CustomEvent('page:enter', { detail: { page, route } }));
-      const anchor = new URLSearchParams(query).get('anchor');
       const target = anchor && document.getElementById(anchor);
       if (target) target.scrollIntoView();
       else window.scrollTo(0, 0);
