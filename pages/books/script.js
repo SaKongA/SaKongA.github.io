@@ -60,6 +60,18 @@ export function renderBookReading(container, book, file, chapter) {
   article.querySelector('.post-header').hidden = true;
   const content = article.querySelector('.post-content');
   content.innerHTML = chapter.html;
+  area.classList.add('book-reading-page');
+  content.classList.add('book-prose');
+  for (const paragraph of content.querySelectorAll(':scope > p')) {
+    const text = paragraph.textContent.trim();
+    const reference = paragraph.firstElementChild?.getAttribute('href');
+    if (/^\[\d+\]/.test(text) && reference?.startsWith('#id')) {
+      paragraph.classList.add('book-footnote');
+    }
+    if (/^(?:语句\s*→|switch\s*\(控制表达式\)\s*\{)/.test(text) && paragraph.querySelector('br')) {
+      paragraph.classList.add('book-syntax');
+    }
+  }
   const bookBase = new URL(`./books/${encodeURIComponent(book.id)}/`, document.baseURI);
   const pageUrl = new URL(encodeURIComponent(file), bookBase);
   const tocHeading = [...content.children].find(element =>

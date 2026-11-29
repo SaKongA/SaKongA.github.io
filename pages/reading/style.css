@@ -47,6 +47,11 @@
   min-width: 0;
 }
 
+.reading-page.book-reading-page {
+  --book-measure: 37.5rem;
+  max-width: var(--book-measure);
+}
+
 .book-outline {
   margin-top: 24px;
   font-size: 0.875rem;
@@ -102,8 +107,8 @@
 }
 
 @media (min-width: 980px) {
-  .reading-page.has-book-outline {
-    max-width: none;
+  .reading-page.book-reading-page.has-book-outline {
+    max-width: calc(var(--book-measure) + 224px);
   }
 
   .book-reading-layout {
@@ -185,6 +190,85 @@
   margin-top: 40px;
   line-height: 1.8;
   overflow-wrap: anywhere;
+}
+
+.book-prose {
+  color: color-mix(in srgb, var(--ink) 84%, var(--muted));
+  font-size: 0.9375rem;
+  line-height: 1.95;
+}
+
+.book-prose p,
+.book-prose :is(ul, ol, blockquote) {
+  margin-block: 0 1.15em;
+}
+
+.book-prose :is(ul, ol) :is(ul, ol) {
+  margin-block: 0.35em 0;
+}
+
+.book-prose li + li {
+  margin-top: 0.3em;
+}
+
+.book-prose :is(h1, h2, h3, h4, h5, h6) {
+  margin: 2em 0 0.65em;
+  color: var(--ink);
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+
+.book-prose :is(h1, h2):first-child {
+  margin-top: 0;
+}
+
+.book-prose :is(h1, h2) {
+  font-size: clamp(1.5rem, 1.15rem + 1.3vw, 2rem);
+  font-weight: 650;
+}
+
+.book-prose h3 {
+  font-size: 1.25em;
+  font-weight: 650;
+}
+
+.book-prose :is(h4, h5, h6) {
+  font-size: 1.06em;
+  font-weight: 600;
+}
+
+.book-prose :is(strong, em) {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.book-prose :not(pre) > code {
+  font-size: 0.91em;
+}
+
+.book-prose a :is(strong, em) {
+  color: inherit;
+}
+
+.book-prose hr {
+  margin-block: 1.75rem 0.9rem;
+  border: 0;
+  border-top: 1px solid var(--raised);
+}
+
+.book-prose .book-footnote {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.book-prose .book-syntax {
+  padding: 0.75em 1em;
+  border-radius: 8px;
+  background: var(--panel);
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  line-height: 1.55;
 }
 
 .post-content img {
