@@ -43,6 +43,103 @@
   color: var(--accent);
 }
 
+.book-reading-body {
+  min-width: 0;
+}
+
+.book-outline {
+  margin-top: 24px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.book-outline summary {
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.book-outline-caption {
+  display: none;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.book-outline nav {
+  max-height: min(48vh, 360px);
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+}
+
+.book-outline ul {
+  margin: 4px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.book-outline a {
+  display: block;
+  margin-inline-start: calc(var(--outline-depth) * 12px);
+  padding: 5px 8px;
+  border-radius: 6px;
+  color: var(--muted);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color var(--selection-duration) ease;
+}
+
+.book-outline a:hover,
+.book-outline a[aria-current="location"] {
+  color: var(--accent);
+}
+
+.book-outline a:focus-visible {
+  outline-offset: -2px;
+}
+
+.book-outline-target,
+.book-outline-target a[id] {
+  scroll-margin-top: 24px;
+}
+
+@media (min-width: 980px) {
+  .reading-page.has-book-outline {
+    max-width: none;
+  }
+
+  .book-reading-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(160px, 192px);
+    gap: 32px;
+    align-items: start;
+  }
+
+  .book-reading-body {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .book-outline {
+    position: sticky;
+    top: 28px;
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 40px;
+  }
+
+  .book-outline summary {
+    display: none;
+  }
+
+  .book-outline-caption {
+    display: block;
+  }
+
+  .book-outline nav {
+    max-height: calc(100vh - 90px);
+    max-height: calc(100dvh - 90px);
+  }
+}
+
 .book-pagination {
   display: flex;
   justify-content: space-between;

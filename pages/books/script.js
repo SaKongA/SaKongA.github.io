@@ -1,4 +1,5 @@
 import { enhanceCodeBlocks, enhanceTables } from '../reading/script.js';
+import { createBookOutline } from './outline.js';
 
 function bookRoute(book, file, anchor = '') {
   const route = `#/books/${encodeURIComponent(book.id)}/${encodeURIComponent(file)}`;
@@ -51,6 +52,7 @@ export function renderBookReading(container, book, file, chapter) {
   directory.href = bookRoute(book, 'index.md');
   directory.textContent = book.title;
   directory.className = 'book-directory';
+  directory.dataset.scroll = 'directory';
   toolbar.append(directory);
 
   const contents = book.contents || [];
@@ -60,6 +62,11 @@ export function renderBookReading(container, book, file, chapter) {
   content.innerHTML = chapter.html;
   const bookBase = new URL(`./books/${encodeURIComponent(book.id)}/`, document.baseURI);
   const pageUrl = new URL(encodeURIComponent(file), bookBase);
+  const tocHeading = [...content.children].find(element =>
+    element.matches('h2, h3, h4, p') && element.textContent.trim() === '目录'
+  );
+  const standaloneToc = file === 'index.md' || /^pt\d+\.md$/.test(file);
+  const tocList = tocHeading?.nextElementSibling;
 
   for (const link of content.querySelectorAll('a[href]')) {
     const target = new URL(link.getAttribute('href'), pageUrl);
@@ -68,6 +75,12 @@ export function renderBookReading(container, book, file, chapter) {
     if (!book.chapters.includes(name)) continue;
     const anchor = target.hash ? decodeURIComponent(target.hash.slice(1)) : '';
     link.href = bookRoute(book, name, anchor);
+    const inDirectory = standaloneToc
+      ? tocHeading && (tocHeading.compareDocumentPosition(link) & Node.DOCUMENT_POSITION_FOLLOWING)
+      : tocList?.matches('ul, ol') && tocList.contains(link);
+    if (inDirectory) {
+      link.dataset.scroll = 'directory';
+    }
   }
 
   for (const image of content.querySelectorAll('img[src]')) {
@@ -76,6 +89,21 @@ export function renderBookReading(container, book, file, chapter) {
 
   enhanceTables(content);
   enhanceCodeBlocks(content);
+
+  let readingBody = area;
+  if (file !== 'index.md') {
+    const outline = createBookOutline(content, anchor => bookRoute(book, file, anchor));
+    if (outline) {
+      const layout = document.createElement('div');
+      layout.className = 'book-reading-layout';
+      readingBody = document.createElement('div');
+      readingBody.className = 'book-reading-body';
+      article.replaceWith(layout);
+      layout.append(outline, readingBody);
+      readingBody.append(article);
+      area.classList.add('has-book-outline');
+    }
+  }
 
   const current = contents.findIndex(item => item.file === file);
   const previous = current > 0 ? contents[current - 1] : null;
@@ -100,6 +128,6 @@ export function renderBookReading(container, book, file, chapter) {
       link.append(caption, title);
       pagination.append(link);
     }
-    area.append(pagination);
+    readingBody.append(pagination);
   }
 }

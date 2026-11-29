@@ -1,3 +1,5 @@
+import { scrollBehavior } from './scroll-motion.js';
+
 const content = document.querySelector('#content');
 let pageStyle = document.querySelector('#page-style');
 const navigation = document.querySelectorAll('.site-nav a');
@@ -5,6 +7,14 @@ const visitorStats = document.querySelector('#visitor-stats');
 const site = document.querySelector('.site');
 const pages = new Set(['articles', 'books', 'about']);
 let currentRequest;
+let directoryScrollURL;
+
+function scrollToAnchor(anchor, animate) {
+  const behavior = scrollBehavior(animate);
+  const target = anchor && document.getElementById(anchor);
+  if (target) target.scrollIntoView({ behavior });
+  else window.scrollTo({ top: 0, left: 0, behavior });
+}
 
 function escape(value) {
   return String(value).replace(/[&<>"']/g, character => ({
@@ -52,6 +62,8 @@ async function render() {
   if (currentRequest) currentRequest.abort();
   const controller = new AbortController();
   currentRequest = controller;
+  const animateDirectoryJump = location.href === directoryScrollURL;
+  directoryScrollURL = undefined;
 
   const [routePath, query = ''] = location.hash.slice(2).split('?');
   const route = routePath.split('/');
@@ -131,9 +143,7 @@ async function render() {
         bookModule.renderBookReading(content, book, filename, chapter);
       }
       document.dispatchEvent(new CustomEvent('page:enter', { detail: { page, route } }));
-      const target = anchor && document.getElementById(anchor);
-      if (target) target.scrollIntoView();
-      else window.scrollTo(0, 0);
+      scrollToAnchor(anchor, animateDirectoryJump);
     }
   } catch (error) {
     if (error.name !== 'AbortError' && !controller.signal.aborted) {
@@ -147,6 +157,19 @@ async function render() {
     }
   }
 }
+
+content.addEventListener('click', event => {
+  if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const link = event.target.closest('a[data-scroll="directory"]');
+  if (!link) return;
+  if (link.href === location.href) {
+    event.preventDefault();
+    const query = link.hash.split('?')[1];
+    scrollToAnchor(new URLSearchParams(query).get('anchor'), true);
+  } else {
+    directoryScrollURL = link.href;
+  }
+});
 
 window.addEventListener('hashchange', render);
 render();
